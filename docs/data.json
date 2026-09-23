@@ -1,0 +1,876 @@
+{
+  "timestamp": 1796566192231,
+  "timeAr": "6‏/12‏/2026، 14:09:52",
+  "pair": "USDT/LYD",
+  "source": "Binance P2P",
+  "buy": {
+    "count": 16,
+    "best": 12.15,
+    "bestAd": {
+      "price": 12.15,
+      "minLimit": 10,
+      "maxLimit": 65000,
+      "available": 124.82,
+      "completionRate": 99.7,
+      "orders": 537,
+      "nickname": "AbdulmajeedLY",
+      "isMerchant": false,
+      "payMethods": [
+        "Bank Transfer",
+        "BANK"
+      ],
+      "tradeType": "BUY"
+    },
+    "avg": 12.28,
+    "median": 12.24,
+    "worst": 12.57,
+    "totalAvailable": 26427.25,
+    "spreadAds": [
+      {
+        "price": 12.15,
+        "minLimit": 10,
+        "maxLimit": 65000,
+        "available": 124.82,
+        "completionRate": 99.7,
+        "orders": 537,
+        "nickname": "AbdulmajeedLY",
+        "isMerchant": false,
+        "payMethods": [
+          "Bank Transfer",
+          "BANK"
+        ],
+        "tradeType": "BUY"
+      },
+      {
+        "price": 12.2,
+        "minLimit": 10,
+        "maxLimit": 65000,
+        "available": 517.31,
+        "completionRate": 96,
+        "orders": 212,
+        "nickname": "3_zomui",
+        "isMerchant": false,
+        "payMethods": [
+          "Bank Transfer"
+        ],
+        "tradeType": "BUY"
+      },
+      {
+        "price": 12.2,
+        "minLimit": 500,
+        "maxLimit": 65000,
+        "available": 4739.47,
+        "completionRate": 98.7,
+        "orders": 907,
+        "nickname": "abdo_almishrge",
+        "isMerchant": false,
+        "payMethods": [
+          "Transfers with specific bank"
+        ],
+        "tradeType": "BUY"
+      },
+      {
+        "price": 12.2,
+        "minLimit": 300,
+        "maxLimit": 65000,
+        "available": 2606.5,
+        "completionRate": 98.9,
+        "orders": 531,
+        "nickname": "Alicrypto218",
+        "isMerchant": false,
+        "payMethods": [
+          "Bank Transfer"
+        ],
+        "tradeType": "BUY"
+      },
+      {
+        "price": 12.2,
+        "minLimit": 10,
+        "maxLimit": 500,
+        "available": 1000,
+        "completionRate": 90.6,
+        "orders": 594,
+        "nickname": "NASIR_LY",
+        "isMerchant": false,
+        "payMethods": [
+          "Transfers with specific bank"
+        ],
+        "tradeType": "BUY"
+      },
+      {
+        "price": 12.2,
+        "minLimit": 1000,
+        "maxLimit": 65000,
+        "available": 1266.61,
+        "completionRate": 90.3,
+        "orders": 65,
+        "nickname": "Hammad_LY",
+        "isMerchant": false,
+        "payMethods": [
+          "North Africa Bank",
+          "Bank of Commerce & Development",
+          "Wahda Bank",
+          "Bank Transfer"
+        ],
+        "tradeType": "BUY"
+      },
+      {
+        "price": 12.2,
+        "minLimit": 100,
+        "maxLimit": 65000,
+        "available": 600,
+        "completionRate": 97,
+        "orders": 345,
+        "nickname": "TARJIM_LY",
+        "isMerchant": false,
+        "payMethods": [
+          "Bank Transfer"
+        ],
+        "tradeType": "BUY"
+      },
+      {
+        "price": 12.23,
+        "minLimit": 10,
+        "maxLimit": 65000,
+        "available": 205.69,
+        "completionRate": 99.1,
+        "orders": 504,
+        "nickname": "Ali_Musbah",
+        "isMerchant": false,
+        "payMethods": [
+          "Bank Transfer"
+        ],
+        "tradeType": "BUY"
+      },
+      {
+        "price": 12.25,
+        "minLimit": 10,
+        "maxLimit": 4122,
+        "available": 336.5,
+        "completionRate": 91.7,
+        "orders": 66,
+        "nickname": "Melad-Esm",
+        "isMerchant": false,
+        "payMethods": [
+          "Bank Transfer"
+        ],
+        "tradeType": "BUY"
+      },
+      {
+        "price": 12.27,
+        "minLimit": 50,
+        "maxLimit": 10000,
+        "available": 501.79,
+        "completionRate": 82.9,
+        "orders": 121,
+        "nickname": "ABMKS",
+        "isMerchant": false,
+        "payMethods": [
+          "Bank Transfer"
+        ],
+        "tradeType": "BUY"
+      }
+    ]
+  },
+  "sell": {
+    "count": 19,
+    "best": 12.2,
+    "bestAd": {
+      "price": 12.2,
+      "minLimit": 10000,
+      "maxLimit": 65000,
+      "available": 10000,
+      "completionRate": 100,
+      "orders": 79,
+      "nickname": "Ayoub Abosnena ",
+      "isMerchant": false,
+      "payMethods": [
+        "Bank Transfer"
+      ],
+      "tradeType": "SELL"
+    },
+    "avg": 10.22,
+    "median": 11.5,
+    "worst": 6.49,
+    "totalAvailable": 153274.13,
+    "spreadAds": [
+      {
+        "price": 12.2,
+        "minLimit": 10000,
+        "maxLimit": 65000,
+        "available": 10000,
+        "completionRate": 100,
+        "orders": 79,
+        "nickname": "Ayoub Abosnena ",
+        "isMerchant": false,
+        "payMethods": [
+          "Bank Transfer"
+        ],
+        "tradeType": "SELL"
+      },
+      {
+        "price": 12.16,
+        "minLimit": 1000,
+        "maxLimit": 65000,
+        "available": 47109.53,
+        "completionRate": 90.3,
+        "orders": 65,
+        "nickname": "Hammad_LY",
+        "isMerchant": false,
+        "payMethods": [
+          "Transfers with specific bank",
+          "Jumhouria Bank",
+          "Bank Transfer"
+        ],
+        "tradeType": "SELL"
+      },
+      {
+        "price": 12.07,
+        "minLimit": 200,
+        "maxLimit": 65000,
+        "available": 665.12,
+        "completionRate": 95.6,
+        "orders": 281,
+        "nickname": "P2P-9bc4bbzr",
+        "isMerchant": false,
+        "payMethods": [
+          "Bank Transfer"
+        ],
+        "tradeType": "SELL"
+      },
+      {
+        "price": 11.92,
+        "minLimit": 150,
+        "maxLimit": 65000,
+        "available": 13,
+        "completionRate": 98.2,
+        "orders": 363,
+        "nickname": "Ahmed_Za",
+        "isMerchant": false,
+        "payMethods": [
+          "Bank Transfer"
+        ],
+        "tradeType": "SELL"
+      },
+      {
+        "price": 11.91,
+        "minLimit": 10,
+        "maxLimit": 600,
+        "available": 246.47,
+        "completionRate": 97.2,
+        "orders": 1510,
+        "nickname": "Hodifa001",
+        "isMerchant": false,
+        "payMethods": [
+          "Yaqeen Bank",
+          "Wahda Bank",
+          "Jumhouria Bank",
+          "Bank Transfer",
+          "Transfers with specific bank"
+        ],
+        "tradeType": "SELL"
+      },
+      {
+        "price": 11.88,
+        "minLimit": 200,
+        "maxLimit": 65000,
+        "available": 200,
+        "completionRate": 91.4,
+        "orders": 85,
+        "nickname": "Mohammeder",
+        "isMerchant": false,
+        "payMethods": [
+          "Bank Transfer"
+        ],
+        "tradeType": "SELL"
+      },
+      {
+        "price": 11.8,
+        "minLimit": 10,
+        "maxLimit": 65000,
+        "available": 1158.9,
+        "completionRate": 86.2,
+        "orders": 81,
+        "nickname": "PREXSTOR",
+        "isMerchant": false,
+        "payMethods": [
+          "Nuran Mobile",
+          "Alwaha Bank",
+          "North Africa Bank",
+          "Jumhouria Bank",
+          "Bank Transfer"
+        ],
+        "tradeType": "SELL"
+      },
+      {
+        "price": 11.7,
+        "minLimit": 10,
+        "maxLimit": 22800,
+        "available": 1375.72,
+        "completionRate": 91.7,
+        "orders": 66,
+        "nickname": "Melad-Esm",
+        "isMerchant": false,
+        "payMethods": [
+          "Bank Transfer"
+        ],
+        "tradeType": "SELL"
+      },
+      {
+        "price": 11.65,
+        "minLimit": 50,
+        "maxLimit": 20000,
+        "available": 500,
+        "completionRate": 98.5,
+        "orders": 721,
+        "nickname": "MUETAZ_JBRIL",
+        "isMerchant": false,
+        "payMethods": [
+          "Jumhouria Bank",
+          "Transfers with specific bank",
+          "Bank Transfer"
+        ],
+        "tradeType": "SELL"
+      },
+      {
+        "price": 11.5,
+        "minLimit": 300,
+        "maxLimit": 65000,
+        "available": 49781.73,
+        "completionRate": 96,
+        "orders": 212,
+        "nickname": "3_zomui",
+        "isMerchant": false,
+        "payMethods": [
+          "Bank Transfer",
+          "Transfers with specific bank"
+        ],
+        "tradeType": "SELL"
+      }
+    ]
+  },
+  "spread": 0.05,
+  "spreadPct": 0.41,
+  "mid": 12.18,
+  "newAds": {
+    "buy": 0,
+    "sell": 0,
+    "goneBuy": 0,
+    "goneSell": 0,
+    "recent": [
+      {
+        "id": "1796566035354-b1",
+        "t": 1796566035354,
+        "type": "buy",
+        "nickname": "AbdulmajeedLY",
+        "price": 12.15,
+        "available": 124.82
+      },
+      {
+        "id": "1796565982925-b1",
+        "t": 1796565982925,
+        "type": "buy",
+        "nickname": "Hammad_LY",
+        "price": 12.2,
+        "available": 1266.61
+      },
+      {
+        "id": "1796565982925-b2",
+        "t": 1796565982925,
+        "type": "buy",
+        "nickname": "TARJIM_LY",
+        "price": 12.2,
+        "available": 600
+      },
+      {
+        "id": "1796565982925-s1",
+        "t": 1796565982925,
+        "type": "sell",
+        "nickname": "3_zomui",
+        "price": 11.5,
+        "available": 49781.73
+      },
+      {
+        "id": "1796565930512-b1",
+        "t": 1796565930512,
+        "type": "buy",
+        "nickname": "TARJIM_LY",
+        "price": 12.27,
+        "available": 698
+      },
+      {
+        "id": "1796565930512-s1",
+        "t": 1796565930512,
+        "type": "sell",
+        "nickname": "MUETAZ_JBRIL",
+        "price": 11.65,
+        "available": 500
+      },
+      {
+        "id": "1796565878256-s1",
+        "t": 1796565878256,
+        "type": "sell",
+        "nickname": "moadknan",
+        "price": 12.12,
+        "available": 29.5
+      },
+      {
+        "id": "1796565773679-b1",
+        "t": 1796565773679,
+        "type": "buy",
+        "nickname": "NASIR_LY",
+        "price": 12.2,
+        "available": 1000
+      },
+      {
+        "id": "1796565773679-b2",
+        "t": 1796565773679,
+        "type": "buy",
+        "nickname": "Ahmed_Za",
+        "price": 12.24,
+        "available": 1131
+      },
+      {
+        "id": "1796565668587-s1",
+        "t": 1796565668587,
+        "type": "sell",
+        "nickname": "Ahmed_Za",
+        "price": 11.92,
+        "available": 13
+      },
+      {
+        "id": "1796565563783-b1",
+        "t": 1796565563783,
+        "type": "buy",
+        "nickname": "ABMKS",
+        "price": 12.27,
+        "available": 501.79
+      },
+      {
+        "id": "1796565511507-s1",
+        "t": 1796565511507,
+        "type": "sell",
+        "nickname": "P2P-9bc4bbzr",
+        "price": 12.07,
+        "available": 745
+      },
+      {
+        "id": "1796565406694-b1",
+        "t": 1796565406694,
+        "type": "buy",
+        "nickname": "Mathkour",
+        "price": 12.19,
+        "available": 400
+      },
+      {
+        "id": "1796565406694-s1",
+        "t": 1796565406694,
+        "type": "sell",
+        "nickname": "Julie Gaudy EhKO",
+        "price": 12.06,
+        "available": 1500
+      },
+      {
+        "id": "1796565406694-s2",
+        "t": 1796565406694,
+        "type": "sell",
+        "nickname": "Melad-Esm",
+        "price": 11.7,
+        "available": 1675.66
+      },
+      {
+        "id": "1796565354443-b1",
+        "t": 1796565354443,
+        "type": "buy",
+        "nickname": "Alicrypto218",
+        "price": 12.2,
+        "available": 2606.5
+      },
+      {
+        "id": "1796565301743-b1",
+        "t": 1796565301743,
+        "type": "buy",
+        "nickname": "Moath25",
+        "price": 12.19,
+        "available": 520
+      },
+      {
+        "id": "1796565301743-b2",
+        "t": 1796565301743,
+        "type": "buy",
+        "nickname": "Mathkour",
+        "price": 12.2,
+        "available": 309.78
+      },
+      {
+        "id": "1796565301743-b3",
+        "t": 1796565301743,
+        "type": "buy",
+        "nickname": "Alicrypto218",
+        "price": 12.22,
+        "available": 2606.5
+      },
+      {
+        "id": "1796565249545-b1",
+        "t": 1796565249545,
+        "type": "buy",
+        "nickname": "Melad-Esm",
+        "price": 12.25,
+        "available": 36.5
+      },
+      {
+        "id": "1796565197321-b1",
+        "t": 1796565197321,
+        "type": "buy",
+        "nickname": "TARJIM_LY",
+        "price": 12.27,
+        "available": 698
+      },
+      {
+        "id": "1796565145015-b1",
+        "t": 1796565145015,
+        "type": "buy",
+        "nickname": "abdo_almishrge",
+        "price": 12.2,
+        "available": 4739.47
+      },
+      {
+        "id": "1796565145015-s1",
+        "t": 1796565145015,
+        "type": "sell",
+        "nickname": "عبدالعظيم عمار",
+        "price": 10.66,
+        "available": 6565.82
+      },
+      {
+        "id": "1796565040029-b1",
+        "t": 1796565040029,
+        "type": "buy",
+        "nickname": "3_zomui",
+        "price": 12.2,
+        "available": 2037.46
+      },
+      {
+        "id": "1796565040029-s1",
+        "t": 1796565040029,
+        "type": "sell",
+        "nickname": "Mahdi_Suultan",
+        "price": 11,
+        "available": 500
+      },
+      {
+        "id": "1796564987695-b1",
+        "t": 1796564987695,
+        "type": "buy",
+        "nickname": "NASIR_LY",
+        "price": 12.21,
+        "available": 300
+      },
+      {
+        "id": "1796564987695-b2",
+        "t": 1796564987695,
+        "type": "buy",
+        "nickname": "abdo_almishrge",
+        "price": 12.22,
+        "available": 4739.47
+      },
+      {
+        "id": "1796564935418-s1",
+        "t": 1796564935418,
+        "type": "sell",
+        "nickname": "3_zomui",
+        "price": 11.5,
+        "available": 49781.73
+      },
+      {
+        "id": "1796564883026-b1",
+        "t": 1796564883026,
+        "type": "buy",
+        "nickname": "Moath25",
+        "price": 12.1,
+        "available": 520
+      },
+      {
+        "id": "1796564830796-b1",
+        "t": 1796564830796,
+        "type": "buy",
+        "nickname": "Mathkour",
+        "price": 12.21,
+        "available": 300
+      }
+    ],
+    "recentGone": [
+      {
+        "id": "1796566035354-bg1",
+        "t": 1796566035354,
+        "kind": "gone",
+        "type": "buy",
+        "nickname": "Ahmed_Za",
+        "price": 12.24,
+        "available": 1131
+      },
+      {
+        "id": "1796565982925-sg1",
+        "t": 1796565982925,
+        "kind": "gone",
+        "type": "sell",
+        "nickname": "moadknan",
+        "price": 12.12,
+        "available": 29.5
+      },
+      {
+        "id": "1796565930512-bg1",
+        "t": 1796565930512,
+        "kind": "gone",
+        "type": "buy",
+        "nickname": "Mathkour",
+        "price": 12.19,
+        "available": 89.02
+      },
+      {
+        "id": "1796565930512-sg1",
+        "t": 1796565930512,
+        "kind": "gone",
+        "type": "sell",
+        "nickname": "Julie Gaudy EhKO",
+        "price": 12.06,
+        "available": 756.18
+      },
+      {
+        "id": "1796565878256-sg1",
+        "t": 1796565878256,
+        "kind": "gone",
+        "type": "sell",
+        "nickname": "MUETAZ_JBRIL",
+        "price": 11.65,
+        "available": 500
+      },
+      {
+        "id": "1796565668587-sg1",
+        "t": 1796565668587,
+        "kind": "gone",
+        "type": "sell",
+        "nickname": "3_zomui",
+        "price": 11.5,
+        "available": 49781.73
+      },
+      {
+        "id": "1796565563783-bg1",
+        "t": 1796565563783,
+        "kind": "gone",
+        "type": "buy",
+        "nickname": "Moath25",
+        "price": 12.19,
+        "available": 520
+      },
+      {
+        "id": "1796565511507-sg1",
+        "t": 1796565511507,
+        "kind": "gone",
+        "type": "sell",
+        "nickname": "Mahdi_Suultan",
+        "price": 11,
+        "available": 500
+      },
+      {
+        "id": "1796565406694-sg1",
+        "t": 1796565406694,
+        "kind": "gone",
+        "type": "sell",
+        "nickname": "عبدالعظيم عمار",
+        "price": 10.66,
+        "available": 6565.82
+      },
+      {
+        "id": "1796565301743-bg1",
+        "t": 1796565301743,
+        "kind": "gone",
+        "type": "buy",
+        "nickname": "ABMKS",
+        "price": 12.27,
+        "available": 501.79
+      },
+      {
+        "id": "1796565249545-bg1",
+        "t": 1796565249545,
+        "kind": "gone",
+        "type": "buy",
+        "nickname": "TARJIM_LY",
+        "price": 12.27,
+        "available": 698
+      },
+      {
+        "id": "1796565197321-bg1",
+        "t": 1796565197321,
+        "kind": "gone",
+        "type": "buy",
+        "nickname": "Moath25",
+        "price": 12.1,
+        "available": 520
+      },
+      {
+        "id": "1796565145015-sg1",
+        "t": 1796565145015,
+        "kind": "gone",
+        "type": "sell",
+        "nickname": "Ahmed_Za",
+        "price": 11.92,
+        "available": 13
+      },
+      {
+        "id": "1796565040029-sg1",
+        "t": 1796565040029,
+        "kind": "gone",
+        "type": "sell",
+        "nickname": "Mathkour",
+        "price": 12,
+        "available": 260.06
+      },
+      {
+        "id": "1796564830796-sg1",
+        "t": 1796564830796,
+        "kind": "gone",
+        "type": "sell",
+        "nickname": "Mahdi_Suultan",
+        "price": 11,
+        "available": 500
+      },
+      {
+        "id": "1796564830796-sg2",
+        "t": 1796564830796,
+        "kind": "gone",
+        "type": "sell",
+        "nickname": "عبدالعظيم عمار",
+        "price": 10.66,
+        "available": 6565.82
+      },
+      {
+        "id": "1796564673795-sg1",
+        "t": 1796564673795,
+        "kind": "gone",
+        "type": "sell",
+        "nickname": "Ahmed_Za",
+        "price": 12.05,
+        "available": 13
+      },
+      {
+        "id": "1796564569129-bg1",
+        "t": 1796564569129,
+        "kind": "gone",
+        "type": "buy",
+        "nickname": "TARJIM_LY",
+        "price": 12.27,
+        "available": 698
+      },
+      {
+        "id": "1796564516736-bg1",
+        "t": 1796564516736,
+        "kind": "gone",
+        "type": "buy",
+        "nickname": "Julie Gaudy EhKO",
+        "price": 12.28,
+        "available": 400
+      },
+      {
+        "id": "1796564359832-sg1",
+        "t": 1796564359832,
+        "kind": "gone",
+        "type": "sell",
+        "nickname": "Julie Gaudy EhKO",
+        "price": 12.11,
+        "available": 1431.57
+      },
+      {
+        "id": "1796564307523-bg1",
+        "t": 1796564307523,
+        "kind": "gone",
+        "type": "buy",
+        "nickname": "P2P-9bc4bbzr",
+        "price": 12.33,
+        "available": 207.19
+      },
+      {
+        "id": "1796564203096-sg1",
+        "t": 1796564203096,
+        "kind": "gone",
+        "type": "sell",
+        "nickname": "moadknan",
+        "price": 12.17,
+        "available": 56.87
+      },
+      {
+        "id": "1796564203096-sg2",
+        "t": 1796564203096,
+        "kind": "gone",
+        "type": "sell",
+        "nickname": "Mathkour",
+        "price": 12.16,
+        "available": 200
+      },
+      {
+        "id": "1796564098448-sg1",
+        "t": 1796564098448,
+        "kind": "gone",
+        "type": "sell",
+        "nickname": "P2P-9bc4bbzr",
+        "price": 12.17,
+        "available": 2150
+      },
+      {
+        "id": "1796564045956-bg1",
+        "t": 1796564045956,
+        "kind": "gone",
+        "type": "buy",
+        "nickname": "Hammad_LY",
+        "price": 12.25,
+        "available": 2738.21
+      },
+      {
+        "id": "1796563993671-sg1",
+        "t": 1796563993671,
+        "kind": "gone",
+        "type": "sell",
+        "nickname": "Ahmed_Za",
+        "price": 12.14,
+        "available": 233
+      },
+      {
+        "id": "1796563731153-sg1",
+        "t": 1796563731153,
+        "kind": "gone",
+        "type": "sell",
+        "nickname": "ABMKS",
+        "price": 12.17,
+        "available": 450
+      },
+      {
+        "id": "1796563469119-sg1",
+        "t": 1796563469119,
+        "kind": "gone",
+        "type": "sell",
+        "nickname": "_Mohamed_Ali",
+        "price": 12.09,
+        "available": 2814.88
+      },
+      {
+        "id": "1796563049909-sg1",
+        "t": 1796563049909,
+        "kind": "gone",
+        "type": "sell",
+        "nickname": "PREXSTOR",
+        "price": 12,
+        "available": 1158.9
+      },
+      {
+        "id": "1796562787644-sg1",
+        "t": 1796562787644,
+        "kind": "gone",
+        "type": "sell",
+        "nickname": "Hodifa001",
+        "price": 11.91,
+        "available": 304.76
+      }
+    ]
+  },
+  "dailyAdded": 0
+}
